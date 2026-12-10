@@ -1,26 +1,94 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Font */
+  --font-main: var(--font-main);
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Primary */
+  --color-primary: #fbc02d;
+  --color-primary-light: #fff3c4;
+  --color-primary-dark: #d99d00;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Background */
+  --color-background: #f5f5dc;
+  --color-white: #ffffff;
+
+  /* Text */
+  --color-text-primary: #493d32;
+  --color-text-secondary: #817467;
+  --color-text-muted: #a99d8f;
+
+  /* Border */
+  --color-border: #e9dfc5;
+
+  /* Status / Dashboard */
+  --color-purple: #d9b94d;
+  --color-blue: #e9b85b;
+  --color-green: #a6a078;
+  --color-red: #c62828;
+  --color-yellow: #fbc02d;
+
+  /* Accent */
+  --color-orange: #ff8f00;
+
+  /* Light backgrounds */
+  --color-purple-bg: #fff5d9;
+  --color-blue-bg: #fff0d9;
+  --color-green-bg: #f0f0dc;
+  --color-red-bg: #fce8e8;
+  --color-yellow-bg: #fff8df;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: #493d32;
+  background-color: #f5f5dc;
+  font-family: var(--font-main), sans-serif;
+}
+
+/* Active sidebar item */
+.active-sidebar {
+  background-color: #fbc02d;
+  color: #493d32;
+  transition: all 300ms ease-in-out;
+}
+
+/* Page animation */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 300ms ease-out;
+}
+
+/* Sidebar scrollbar */
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #fbc02d transparent;
+}
+
+/* Chrome, Edge, Safari */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background-color: #fbc02d;
+  border-radius: 999px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #ff8f00;
 }
