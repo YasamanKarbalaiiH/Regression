@@ -12,6 +12,7 @@ import {
   BrainCircuit,
   ChartNoAxesCombined,
   Target,
+  Info,
   Menu,
   X,
   ChevronLeft,
@@ -52,6 +53,11 @@ const menuItems = [
     title: "پیش‌بینی زمان اجرا",
     href: "/dashboard/prediction",
     icon: Target,
+  },
+  {
+    title: "درباره",
+    href: "/dashboard/about",
+    icon: Info,
   },
 ];
 
