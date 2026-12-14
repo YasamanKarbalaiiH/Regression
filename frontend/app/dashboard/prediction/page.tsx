@@ -323,6 +323,9 @@ export default function PredictionPage() {
                 مدلی را انتخاب کنید که می‌خواهید برای تخمین زمان اجرای GPU
                 استفاده شود.
               </p>
+              <p className="mt-2 text-xs  text-text-secondary">
+                بهترین مدل : Random Forest
+              </p>
             </div>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {setup.features.map((feature) => (
