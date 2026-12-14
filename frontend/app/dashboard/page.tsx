@@ -83,7 +83,7 @@ export default function DashboardPage() {
           <p className="text-sm text-text-secondary mb-2">داشبورد پروژه</p>
           <Link
             href="/"
-            className="transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg inline-block rounded-xl bg-primary px-8 py-3 text-black hover:bg-primary-dark"
+            className="transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg inline-block rounded-xl bg-primary px-8 py-3 text-black hover:bg-primary-dark mb-5"
           >
             برگشت به خانه
           </Link>
