@@ -246,7 +246,7 @@ export default function EvaluationPage() {
             <SummaryCard
               icon={BrainCircuit}
               title="مدل‌های موفق"
-              value={`${evaluation.successful_models} از ${evaluation.models_count}`}
+              value={`${evaluation.successful_models} / ${evaluation.models_count}`}
               description="Successfully Evaluated"
             />
 
