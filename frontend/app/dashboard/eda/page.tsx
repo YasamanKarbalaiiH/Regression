@@ -641,10 +641,8 @@ export default function EDAPage() {
                 </div>
               </div>
 
-              <div className="mb-4 flex justify-between text-xs text-text-muted">
-                <span>-1</span>
+              <div className="mb-4 flex justify-center text-xs text-text-muted">
                 <span>0</span>
-                <span>+1</span>
               </div>
 
               <div className="space-y-5">
